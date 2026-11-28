@@ -6,7 +6,7 @@
 
 ## 下载
 
-前往 [Releases 页面](releases/latest) 下载 `FocusDango.exe`。
+前往 [Releases 页面](https://github.com/Mr1yao/FocusDango/releases/latest) 下载 `FocusDango.exe`，也可以[直接下载 v1.0.0](https://github.com/Mr1yao/FocusDango/releases/download/v1.0.0/FocusDango.exe)。
 
 - 双击 `FocusDango.exe` 即可运行，**无需安装**。
 - 建议把 exe 放到桌面，或者建立一个快捷方式，方便下次打开。
